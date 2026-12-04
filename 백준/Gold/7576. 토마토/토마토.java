@@ -1,6 +1,15 @@
 import java.io.*;
 import java.util.*;
+
 public class Main {
+    static class Pair{
+        int x, y, day;
+        public Pair(int x, int y, int day){
+            this.x = x;
+            this.y = y;
+            this.day = day;
+        }
+    }
     static BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     static BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
@@ -45,7 +54,9 @@ public class Main {
                 if(!tomatos[i][j]){
                     flag = true;
                 }
+                if(flag) break;
             }
+            if(flag) break;
         }
         if(flag){
             bw.write("-1");
@@ -61,14 +72,4 @@ public class Main {
 
 
 
-}
-
-
-class Pair{
-    int x, y, day;
-    public Pair(int x, int y, int day){
-        this.x = x;
-        this.y = y;
-        this.day = day;
-    }
 }
