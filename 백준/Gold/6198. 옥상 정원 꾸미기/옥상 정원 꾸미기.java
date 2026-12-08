@@ -1,19 +1,17 @@
 import java.io.*;
-import java.util.Stack;
+import java.util.*;
 
 public class Main {
     static BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     static BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
     public static void main(String[] args) throws IOException {
-        Stack<Integer> st = new Stack<>();
+        Deque<Integer> st = new ArrayDeque<>();
 
-        String input = br.readLine();
-        int n = Integer.parseInt(input);
+        int n = Integer.parseInt(br.readLine());
         long[] roofs = new long[n];
         for (int i = 0; i < n; i++) {
-            int building = Integer.parseInt(br.readLine());
-            roofs[i] = building;
+            roofs[i] = Integer.parseInt(br.readLine());
         }
 
         long ans = 0;
